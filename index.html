@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Payment</title>
+     <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- External JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="Phone">
+                <div style="margin-top: 8px;">
+                    <label class="checkbox-group">
+                        <input type="checkbox">
+                        Save this information for next time
+                    </label>
+                </div>
+            </div>
+
+            <div class="section-title">Shipping method</div>
+            <div class="shipping-option">
+                <input type="radio" id="standard" name="shipping" checked>
+                <label for="standard">Standard Free Shipping</label>
+                <span class="shipping-price">FREE</span>
+            </div>
+
+            <div class="section-title">Payment</div>
+            <p style="margin-bottom: 20px; color: #666; font-size: 14px;">All transactions are secure and encrypted.</p>
+
+            <div class="payment-section">
+                <div class="payment-method">
+                    <input type="radio" id="card" name="payment" checked>
+                    <label for="card">Debit - Credit Card</label>
+                    <div class="payment-icons">
+                        <div class="payment-icon visa">VISA</div>
+                        <div class="payment-icon mastercard">MC</div>
+                    </div>
+                </div>
+
+                <!-- <div class="card-illustration">
+                    <div class="card-box"></div>
+                    <div class="card-info">
+                        After clicking "Pay now", you will be redirected to Debit -<br>
+                        Credit Card to complete your purchase securely.
+                    </div>
+                </div> -->
+
+                <div class="payment-method">
+                    <input type="radio" id="cod" name="payment">
+                    <label for="cod">Cash on Delivery (COD)</label>
+                </div>
+            </div>
+
+            <div class="section-title">Billing address</div>
+            <div class="billing-options">
+                <div class="billing-option selected">
+                    <input type="radio" id="same-address" name="billing" checked>
+                    <label for="same-address">Same as shipping address</label>
+                </div>
+                <div class="billing-option">
+                    <input type="radio" id="different-address" name="billing">
+                    <label for="different-address">Use a different billing address</label>
+                </div>
+            </div>
+
+            <button class="pay-button">Pay now</button>
+
+            <div class="footer-links">
+                <a href="#">Refund policy</a>
+                <a href="#">Shipping</a>
+                <a href="#">Privacy policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="order-item">
+                <div class="item-image">
+                    <div class="quantity-badge">1</div>
+                </div>
+                <div class="item-details">
+                    <div class="item-name">Chino Pant - RTC250570-KHI</div>
+                    <div class="item-variant">30 / Khaki / Smart Fit</div>
+                </div>
+                <div class="item-price">Rs 5,250.00</div>
+            </div>
+
+            <div class="discount-section">
+                <input type="text" class="discount-input" placeholder="Discount code or gift card">
+                <button class="apply-button">Apply</button>
+            </div>
+
+            <div class="order-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>Rs 5,250.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping <span class="info-icon">ⓘ</span></span>
+                    <span class="free-shipping">FREE</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>Rs 5,250.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
